@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "BfMBsdc92zbUVd0P3a13u0GB1ojqZFdRQLN5QzcFBZqNN6d5PDZgahjPWrREqGeMoRZlRPTZ4EGT0jyogwjIMQ==",
+  "success": true,
+  "projectFilePath": "/home/katerina/phonebook/Phonebook.Client/Phonebook.Client.csproj",
+  "expectedPackageFiles": [
+    "/home/katerina/.nuget/packages/system.io.pipelines/10.0.1/system.io.pipelines.10.0.1.nupkg.sha512",
+    "/home/katerina/.nuget/packages/system.text.encodings.web/10.0.1/system.text.encodings.web.10.0.1.nupkg.sha512",
+    "/home/katerina/.nuget/packages/system.text.json/10.0.1/system.text.json.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

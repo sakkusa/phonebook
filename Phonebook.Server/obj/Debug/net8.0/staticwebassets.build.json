@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "87KQUxjE6Kq6fct5KHOADmAd9nUNAIJxEVziHYohj0Q=",
+  "Source": "Phonebook.Server",
+  "BasePath": "_content/Phonebook.Server",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
